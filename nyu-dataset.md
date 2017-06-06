@@ -27,4 +27,4 @@ self.keep_joints·=·[0,·2,·4,··#·little
    32]··#·palm
 ```
 
-Use `nyu-joints = True` to use the joints from the original article [Real-Time Continuous Pose Recovery of Human Hands Using Convolutional Networks](http://cims.nyu.edu/~tompson/NYU_Hand_Pose_Dataset.htm), this will also use the links from [Hands deep in deep learning](https://arxiv.org/abs/1502.06807) for visualization
+Use `nyu-joints = True` to use the joints from the original article [Real-Time Continuous Pose Recovery of Human Hands Using Convolutional Networks](https://github.com/hassony2/inria/wiki/nyu-dataset), this will also use the links from [Hands deep in deep learning](https://github.com/hassony2/inria/wiki/1502.06807) for visualization
