@@ -34,3 +34,7 @@ The conversion for one image of size 320*240 takes 3-4 ms with np.assaray from a
 Setting frame takes a long time ! 100 - 200 ms, but then reading each frame is pretty efficient 4-5 ms
 
 Morality : favour Image.open
+
+# Empirical observations
+
+Using PIL to load and transform seems more efficient (factor between 1 and 2) then opencv
