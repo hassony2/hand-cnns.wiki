@@ -6,7 +6,7 @@ This automatically creates a server on the 8097th port (by default on visdom, ca
 
 **If training is local**
 
-head to *localhost:8097*
+head to [localhost:8097](localhost:8097)
 
 **If training is remote**
 
@@ -14,4 +14,4 @@ Create forward ssh tunnel, for instance using
 
 `ssh sequoia -L 4242:gpu101:8097` on local machine
 
-And then, on local machine, go to *localhost:4242*
+And then, on local machine, go to [localhost:4242](localhost:4242)
