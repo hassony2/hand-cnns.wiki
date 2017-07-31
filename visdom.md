@@ -6,7 +6,7 @@ This automatically creates a server on the 8097th port (by default on visdom, ca
 
 **If training is local**
 
-head to [localhost:8097](localhost:8097)
+head to [localhost:8097](www.localhost.com:8097)
 
 **If training is remote**
 
