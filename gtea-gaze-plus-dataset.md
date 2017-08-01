@@ -2,6 +2,10 @@
 
 **resize the videos** 
 
+This **highly** impacts training speed, as resizing is a bottleneck (whether using opencv or PIL) when the input and output images are too different.
+
+Therefore, resizing the images in advance is highly advised, although the code will work without this step.
+
 from GTEA/avi_files
 
 `for file in *.avi; do ffmpeg -i $file -vf scale=320:240 ../resized_avi_files/$file;`
