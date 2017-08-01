@@ -1,6 +1,6 @@
 # Reserve gpu
 
-`screen` + Ctrl a + c to start new session
+tmux
 
 `ssh sequoia`
 
@@ -14,6 +14,8 @@ note which gpu is reserved: gpu_nb
 
 ## setup visualization server
 
+`C-b + %` create vertical pane
+
 `ssh sequoia`
 
 `ssh gpu{gpu__nb}`
@@ -25,6 +27,8 @@ note which gpu is reserved: gpu_nb
 `python -m visdom.server -port 2536`
 
 ## setup ssh forwarding 
+
+`C-b + "` new horizontal pane
 
  `ssh sequoia -L 4242:gpu101:2536`
 
